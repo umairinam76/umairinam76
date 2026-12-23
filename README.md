@@ -1,33 +1,23 @@
-# Muhammad Umair - OpenAI API Developer & AI Automation Engineer
+# Muhammad Umair | AI Voice Agent Developer
 
-I build AI automation systems that connect OpenAI, Claude, ChatGPT, FastAPI, n8n, Zapier, CRMs, dashboards, and internal tools into reliable business workflows.
+I build AI receptionists that answer calls, qualify leads, book appointments and update the CRM. I’m the founder and lead engineer of **ReachFlyAI**, a platform that has handled approximately **5,000 calls**.
 
-I am a Top Rated Upwork freelancer with 100% Job Success and $20K+ earned, focused on AI agents, SaaS dashboards, API integrations, CRM automation, workflow automation, and production-ready full-stack systems.
+[Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
 
-## Core keywords
+## What do you need your phone agent to do?
 
-OpenAI API Developer | AI Automation Developer | AI Agent Developer | FastAPI Developer | n8n Automation Developer | ChatGPT API Integration | Claude API Integration | SaaS CRM Automation | Workflow Automation | API Integration
+- **Take bookings.** I connect Vapi or Retell AI to Twilio or Telnyx, your calendar and your CRM. I test interruptions, rescheduling and transfers to a person.
+- **Fix a failing call flow.** I trace delays, dropped transfers and missed webhooks from the phone call to the backend action.
+- **Follow up after a call.** I use n8n and APIs to save a summary, update the right contact and assign the next task.
+- **Build a voice AI product.** I develop multi-tenant dashboards, real-time audio services and reporting with Node.js, TypeScript, WebSockets and PostgreSQL.
 
-## What I build
+## Work you can inspect
 
-- OpenAI and Claude API integrations for SaaS products and internal tools
-- AI agents for sales, support, lead management, research, operations, and reporting
-- FastAPI and Node.js backends connected to React, Next.js, PostgreSQL, MongoDB, and Supabase-style databases
-- n8n, Zapier, Make, webhooks, email, and CRM workflow automation
-- SaaS CRM dashboards, admin portals, analytics, role-based systems, imports, and reporting flows
+| Project | What to look for |
+| --- | --- |
+| [ReachFlyAI case study](https://github.com/umairinam76/ai-automation-case-studies/blob/main/voice-ai-booking.md) | How I connect call routing, appointment booking and CRM follow-up, with four acceptance tests. |
+| [BookVoice AI](https://github.com/umairinam76/bookvoice-ai-agentplace) | A public booking simulation using Next.js, Deepgram, MCP and Cartesia. |
+| [BookVoice performance report](https://github.com/umairinam76/bookvoice-ai-agentplace/blob/main/docs/performance-report.md) | Across six tests, the first audio sample arrived in 216 ms on average versus 1,223 ms for the complete response. This measures audio delivery only. |
+| [AI automation case studies](https://github.com/umairinam76/ai-automation-case-studies) | OpenAI integrations, sales workflows and SaaS dashboards built with n8n, FastAPI and React. |
 
-## Featured case studies
-
-- [ReachFly.Ai - AI Outreach CRM and OpenAI Automation](https://github.com/umairinam76/ai-automation-case-studies#case-study-1-reachflyai---ai-outreach-crm-and-openai-automation)
-- [AI Sales Automation Workflow - n8n, APIs, Webhooks, and CRM Logic](https://github.com/umairinam76/ai-automation-case-studies#case-study-2-ai-sales-automation-workflow---n8n-apis-webhooks-and-crm-logic)
-- [AI SaaS CRM Dashboard - OpenAI Automation, FastAPI, React, and Operational Analytics](https://github.com/umairinam76/ai-automation-case-studies#case-study-3-ai-saas-crm-dashboard---openai-automation-fastapi-react-and-operational-analytics)
-
-Full case-study repository: https://github.com/umairinam76/ai-automation-case-studies
-
-## Upwork profile
-
-Hire me on Upwork: https://www.upwork.com/freelancers/~01d25155cf2184ac9c
-
-## Positioning
-
-Muhammad Umair is an AI Automation Developer and OpenAI API Developer who helps founders and teams turn manual business workflows into reliable AI-powered software systems.
+For a project estimate, send me your current tools and one example of a call you want the agent to handle. Please remove any personal details first.
