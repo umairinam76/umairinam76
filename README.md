@@ -2,7 +2,7 @@
 
 I build AI receptionists that answer calls, qualify leads, book appointments and update the CRM. I’m the founder and lead engineer of **ReachFlyAI**, a platform that has handled approximately **5,000 calls**.
 
-[Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
+[Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
 
 ## What do you need your phone agent to do?
 
