@@ -4,7 +4,7 @@ I'm a software engineer and technical founder with 7+ years of experience, focus
 
 I build AI receptionists that answer calls, qualify leads, book appointments and update the CRM. I’m the founder and lead engineer of **ReachFlyAI**, a platform that has handled approximately **5,000 calls**.
 
-[Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
+[Professional portfolio](https://umair-portfolio-brown-one.vercel.app/) · [Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
 
 ## Engineering focus
 
@@ -13,6 +13,16 @@ I build AI receptionists that answer calls, qualify leads, book appointments and
 - **Post-quantum security research:** exploring cryptographic inventory, crypto-agility and migration readiness for AI applications; not a claim of certified quantum-safe systems.
 
 [CodeSync Labs](https://www.codesynclabsdev.com/) · [ReachFlyAI](https://reachflyai.com/)
+
+## Engineering publications and learning roadmaps
+
+| Resource | Focus |
+| --- | --- |
+| [Forward Deployed Engineer](https://github.com/umairinam76/Forward-Deployed-Engineer) | 12-week learning roadmap, customer discovery, AI integrations, evaluation, reliability and projects |
+| [Post Quantum Security](https://github.com/umairinam76/Post-Quantum-Security) | PQC foundations, NIST standards, crypto-agility, migration planning and hands-on labs |
+| [Technical articles](https://umair-portfolio-brown-one.vercel.app/blog) | Forward deployed AI, voice latency, agent security and post-quantum readiness |
+| [Research](https://umair-portfolio-brown-one.vercel.app/research) | Research focus and security scope |
+| [Case studies](https://umair-portfolio-brown-one.vercel.app/case-studies) | Engineering and customer project examples |
 
 ## Voice AI engineering
 
@@ -29,5 +39,9 @@ I build AI receptionists that answer calls, qualify leads, book appointments and
 | [BookVoice AI](https://github.com/umairinam76/bookvoice-ai-agentplace) | A public booking simulation using Next.js, Deepgram, MCP and Cartesia. |
 | [BookVoice performance report](https://github.com/umairinam76/bookvoice-ai-agentplace/blob/main/docs/performance-report.md) | Across six tests, the first audio sample arrived in 216 ms on average versus 1,223 ms for the complete response. This measures audio delivery only. |
 | [AI automation case studies](https://github.com/umairinam76/ai-automation-case-studies) | OpenAI integrations, sales workflows and SaaS dashboards built with n8n, FastAPI and React. |
+
+Read the new [forward deployed voice AI case study](https://github.com/umairinam76/ai-automation-case-studies/blob/main/forward-deployed-voice-ai.md), including measured trade-offs and acceptance criteria.
+
+[Book a project discussion](https://calendly.com/umairinam76/30min) · [Portfolio](https://umair-portfolio-brown-one.vercel.app/) · [Client reviews](https://umair-portfolio-brown-one.vercel.app/reviews)
 
 For a project estimate, send me your business requirements, current tools and an example workflow. Please remove any personal details first.
