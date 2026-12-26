@@ -4,7 +4,14 @@ I'm a software engineer and technical founder with 7+ years of experience, focus
 
 I build AI receptionists that answer calls, qualify leads, book appointments and update the CRM. I’m the founder and lead engineer of **ReachFlyAI**, a platform that has handled approximately **5,000 calls**.
 
-[Professional portfolio](https://umair-portfolio-brown-one.vercel.app/) · [Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
+[Professional portfolio](https://umair-portfolio-brown-one.vercel.app/?utm_source=github&utm_medium=referral&utm_campaign=profile) · [Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
+
+## What are you trying to fix?
+
+- **Missed calls after hours.** [Estimate how many appointments you could recover](https://umair-portfolio-brown-one.vercel.app/voice-ai?utm_source=github&utm_medium=referral&utm_campaign=profile#missed-call-calculator) with your own numbers.
+- **A pilot that stalls at the first customer.** [Plan a forward deployed engineering engagement](https://umair-portfolio-brown-one.vercel.app/forward-deployed-engineer?utm_source=github&utm_medium=referral&utm_campaign=profile) with an acceptance test and handover.
+- **An AI feature you want to outsource.** [Scope a freelance AI project](https://umair-portfolio-brown-one.vercel.app/ai-engineering?utm_source=github&utm_medium=referral&utm_campaign=profile) with a sample task, failure case and definition of done.
+- **A customer asking about post-quantum security.** [Prepare a migration readiness review](https://umair-portfolio-brown-one.vercel.app/post-quantum-security?utm_source=github&utm_medium=referral&utm_campaign=profile) covering vendors, ownership and compatibility testing.
 
 ## Engineering focus
 
