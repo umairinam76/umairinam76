@@ -13,7 +13,7 @@ I build AI receptionists that answer calls, qualify leads, book appointments and
 Sign an approved AI prompt or configuration file and verify it before use. The CLI and TypeScript API use Node's native ML-DSA-65. The demo accepts an approved policy and rejects an edited copy. Tested on Node 24.8 and 24.24 with two-way OpenSSL signature checks.
 
 ```sh
-npm install github:umairinam76/Post-Quantum-Security
+npm install https://codeload.github.com/umairinam76/Post-Quantum-Security/tar.gz/fd446784bf9fd8680c71e66ddd45969ea2cfc766
 npx --no-install pqstamp demo
 ```
 
