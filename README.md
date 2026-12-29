@@ -10,11 +10,10 @@ I build AI receptionists that answer calls, qualify leads, book appointments and
 
 ## [PQStamp · Post-quantum security for Node.js](https://github.com/umairinam76/Post-Quantum-Security)
 
-Sign an approved AI prompt or configuration file and verify it before use. The CLI and TypeScript API use Node's native ML-DSA-65. [Available on npm](https://www.npmjs.com/package/pqstamp). The demo accepts an approved policy and rejects an edited copy. Tested on Node 24.8 and 24.24 with two-way OpenSSL signature checks.
+Sign an approved AI prompt or configuration file and verify it before use. The CLI and TypeScript API use Node's native ML-DSA-65. [Available on npm](https://www.npmjs.com/package/pqstamp). [Try the interactive demo](https://umairinam76.github.io/Post-Quantum-Security/) or [run the OpenAI, LangChain, Express and Next.js examples](https://github.com/umairinam76/Post-Quantum-Security/tree/main/examples). Tested on Node 24.8 and 24.24 with two-way OpenSSL signature checks.
 
 ```sh
-npm install pqstamp
-npx --no-install pqstamp demo
+npx pqstamp@0.1.0 demo
 ```
 
 [Security boundaries](https://github.com/umairinam76/Post-Quantum-Security/blob/main/SECURITY.md) · [Migration readiness for SaaS teams](https://umair-portfolio-brown-one.vercel.app/post-quantum-security?utm_source=github_profile&utm_medium=referral&utm_campaign=pqstamp)
